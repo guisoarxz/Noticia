@@ -1,0 +1,66 @@
+body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+header, footer { background: #380060; color: rgb(255, 255, 255); padding: 1rem; text-align: center; }
+nav a { color: white; margin: 0 10px; text-decoration: none; }
+main { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+article { margin-bottom: 40px; }
+aside { background: #f4f4f4; padding: 15px; margin-top: 20px; border-left: 4px solid #333; }
+figure { text-align: center; background: #eee; padding: 10px; margin: 20px 0; }
+figcaption { font-size: 0.9rem; color: #555; }
+
+header, .site-header {
+    background-color: #380060;
+    color: rgb(255, 255, 255);
+    padding: 1rem;
+    text-align: center;
+}
+h1 {
+    margin: 0;
+ font-size: 65px;
+font-weight: bold;
+font-family: 'times new roman', sans-serif;
+
+}
+    form {
+        margin-top: 15px;
+boder: 1px solid #40045267;
+padding: 5px;   
+    }
+    input[type="search"] {
+        padding: 5px;
+        width: 200px;
+        border: 1px solid #40045267;
+        border-radius: 4px;
+    }
+    button {
+        padding: 5px 10px;
+        background-color: #170327;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    
+    /* Header com logo */
+    .header-top {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin-bottom: 12px;
+    }
+
+    .logo {
+        max-width: 80px;
+        height: auto;
+        display: block;
+    }
+
+    @media (max-width: 600px) {
+        .header-top {
+            flex-direction: column;
+            gap: 8px;
+        }
+        h1 { font-size: 32px; }
+        .logo { max-width: 96px; }
+    }
+   

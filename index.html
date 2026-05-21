@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário de um cinema</title>
+<link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+<body>
+
+    <!-- <header>: Cabeçalho principal do site -->
+    <header class="site-header">
+        <div class="header-top">
+            <img src="img/logo.png" alt="Logo Diário de um Cinema" class="logo">
+            <h1>Diário de um cinema</h1>
+        </div>
+        
+        <!-- <nav>: Bloco de links de navegação global -->
+        <nav>
+            <a href="#noticias">Notícias</a> | 
+            <a href="./pages/sobre.html">Sobre</a> | 
+            <a href="./pages/contato.html">Contato</a>
+        </nav>
+
+        <form>
+            Pesquisar notícias
+            <input id="search" name="search" type="search" placeholder="Buscar no site..." />
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+
+    <!-- <main>: Conteúdo principal e exclusivo desta página -->
+    <main>
+
+        <!-- <section>: Agrupa conteúdos relacionados ao mesmo tema (Notícias) -->
+        <section id="noticias">
+            <h2>Últimas Notícias</h2>
+
+            <!-- <article>: Um conteúdo completo e independente (um post, uma notícia) -->
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>Agenda SP: Nova temporada de Euphoria é destaque deste mês</h3>
+                    <p>Publicado em: <time datetime="2026-05-20">20 de Maio de 2026</time></p>
+                </header>
+
+                <p>A terceira temporada de Euphoria estreou <mark>no dia 12 de abril de 2026</mark>. A nova fase da série apresenta um salto temporal, acompanhando os personagens lidando com as responsabilidades e consequências da vida adulta após a época do ensino médio</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="https://preview.redd.it/pq-tem-gente-que-acha-que-pegar-ex-de-amigo-%C3%A9-errado-v0-6769dtueno1h1.jpeg?width=1080&crop=smart&auto=webp&s=e3bf59f8a5795bb728267ab61dd2d0dd79531a6c" alt="Pessoa trabalhando no computador" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Figura 1: casamento de cassie e nate.</figcaption>
+                </figure>
+
+                <p>Os episódios da terceira temporada estão sendo lançados semanalmente, sempre aos domingos, no canal de TV por assinatura HBO e na plataforma de streaming Max..</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver os índices de audiência</summary>
+                    <p>Dados preliminares apontam que a estreia da temporada alcançou um crescimento de até 40% na audiência simultânea da plataforma de streaming em comparação ao ano anterior.</p>
+                </details>
+            </article>
+            
+        </section>
+
+        <!-- <aside>: Conteúdo periférico, que complementa o principal (como uma barra lateral) -->
+        <aside>
+            <h3>Você sabia?</h3>
+            <p>A versão norte-americana de <strong>Euphoria</strong> é baseada em uma minissérie israelense homônima lançada em 2012</p>
+        </aside>
+
+                 <article>
+            <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>Agenda SP: Nova temporada de Euphoria maquiagem e figurino</h3>
+                    <p>Publicado em: <time datetime="2026-05-20">20 de Maio de 2026</time></p>
+                </header>
+
+                <p>Estilo visual de <mark>'Euphoria'</mark> evolui e dita tendências de moda corporativa e gótica</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="https://upload.wikimedia.org/wikipedia/pt/a/a3/Euphoria_Season_3.jpg" alt="Pessoa trabalhando no computador" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Figura 2: Capa da terceira temporada de Euphoria.</figcaption>
+                </figure>
+
+                <p>Nova estética substitui os glitters pesados por traços geométricos nítidos e roupas de alta costura estruturadas.</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver mais detalhes</summary>
+                    <p>Buscas online por termos como 'delineado geométrico escuro' e 'alfaiataria desconstrutivista' dispararam cerca de 65% em aplicativos de compras logo após o início da temporada.</p>
+                </details>
+            </article>
+            
+        </section>
+
+        <!-- <aside>: Conteúdo periférico, que complementa o principal (como uma barra lateral) -->
+    
+             <article id="noticia-trama">
+            <header>
+                <h2>Tensão máxima: Conflitos intensos e traições marcam os rumos da nova temporada</h2>
+            </header>
+                        <p>O enredo da terceira temporada de Euphoria atingiu seu ponto de ebulição. O reencontro dos personagens após o salto temporal trouxe à tona velhas mágoas não resolvidas, desencadeando uma rede de mentiras, chantagens e confrontos diretos que mudaram completamente o destino do grupo.</p>
+            <figure>
+                <img src="https://i.redd.it/k3i7sgam09sg1.jpeg" alt="Maddy Perez e Cassie Howard frente a frente encarando-se com expressões sérias e tensas em uma sala de estar mal iluminada." style="max-width:100%; height:auto;">
+                <figcaption>Figura 1: O acerto de contas definitivo entre as antigas melhores amigas se tornou o arco mais comentado pelos espectadores.</figcaption>
+            </figure>
+
+            <section>
+                <p>Enquanto Rue tenta reconstruir sua vida e recuperar a confiança de sua família em meio a novos segredos, a trama principal se arrasta pelo rastro de destruição deixado pelas obsessões de Nate Jacobs, cujas ações do passado começam a cobrar um preço alto de todos ao seu redor.</p>
+                
+                <details>
+                    <summary>Clique aqui para ver o resumo dos principais arcos</summary>
+                    <p>Os pontos centrais desta fase incluem a disputa judicial secreta envolvendo a família de Nate, o isolamento de Jules na grande metrópole e a chocante aliança inesperada formada entre dois antigos rivais para proteção mútua.</p>
+                </details>
+            </section>
+
+            <aside>
+                <h3>Você Sabia?</h3>
+                <ul>
+                    <p>Muitas das falas mais pesadas do confronto no roteiro foram improvisadas pelas atrizes para aumentar o realismo da carga dramática da cena.</p>
+                    <p>O destino trágico de um dos personagens secundários foi alterado de última hora pelo criador da série para abrir espaço para o mistério que move os episódios finais.</p>
+                </ul>
+    
+        </article>
+    </main>
+            
+
+    </main>
+
+    <!-- <footer>: Rodapé com informações de copyright, autor ou contato -->
+    <footer>
+        <p>&copy; 2026 Diário de um cinema. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
